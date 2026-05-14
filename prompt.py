@@ -1,11 +1,3 @@
-# prompt.py
-# Responsabilidade única: transformar um par de frases em um prompt de texto.
-#
-# Por que um arquivo separado?
-# Porque o prompt é a parte que você vai querer mudar com mais frequência —
-# testar zero-shot vs few-shot, adicionar definições, mudar o idioma das instruções.
-# Deixar isso isolado significa que você nunca precisa tocar nos outros módulos
-# quando experimenta variações de prompt.
 
 # As três labels que o SICK-BR usa. Definidas aqui como constantes
 # para evitar strings mágicas espalhadas pelo código.

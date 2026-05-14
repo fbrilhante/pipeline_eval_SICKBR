@@ -29,7 +29,7 @@ def run_benchmark(model:str, api_key: str, n_examples: int) -> dict:
     # ----- 1. Carregando dataset -----
     # load_dataset() baixa automaticamente da HugginFace Hub se nao estiver em cache
     print("Carregando SICK-BR...")
-    dataset = load_dataset("edugarcia/sickbr")
+    dataset = load_dataset("eduagarcia/sick-br")
 
     #usamos o split "test" --- nunca "train".
     #para benchmark, queremos avaliar em dados que o modelo nunca "viu" durante o treinamento

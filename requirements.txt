@@ -2,6 +2,7 @@
 # Instale com: pip install -r requirements.txt
 
 anthropic>=0.40.0        # cliente oficial da API da Anthropic
+litellm>=1.0.0           # camada de abstração multi-provedor (usado no sanity check)
 datasets>=2.0.0          # HuggingFace datasets — carrega o SICK-BR automaticamente
 scikit-learn>=1.3.0      # accuracy_score, f1_score, classification_report, confusion_matrix
 tqdm>=4.0.0              # barra de progresso no terminal
